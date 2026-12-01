@@ -1,1 +1,2 @@
-# SGT
+# Stereo Geometry Transformer
+
