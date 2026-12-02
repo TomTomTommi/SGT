@@ -7,10 +7,6 @@
 
 <p align="center">Imperial College London · Princeton University</p>
 
-## Raw point-cloud teaser
-
-![SGT stereo inputs and animated raw point clouds for three scenes](./assets/sgt-teaser.gif)
-
 ## Overview
 
 SGT maintains matching features, recurrent states, and disparity predictions at
@@ -18,6 +14,8 @@ full image resolution. A shared Depth Anything V2 Large encoder extracts stereo
 features, a ViT-S initializes disparity, and a shared ViT-L updater performs
 four refinement iterations using warped right-view features. The model is
 trained with Simplified Mixture-of-Laplace.
+
+![SGT stereo inputs and animated raw point clouds for three scenes](./assets/sgt-teaser.gif)
 
 ## Performance Snapshot
 
