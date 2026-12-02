@@ -5,9 +5,7 @@
   <a href="https://tomtomtommi.github.io/SGT/"><img src="https://img.shields.io/badge/SGT-Project%20Page-blue" alt="SGT project page"></a>
 </p>
 
-**Junpeng Jing<sup>1</sup> · Yihan Wang<sup>2</sup> · Zhelun Shen<sup>1</sup> · Rolandos Alexandros Potamias<sup>1</sup> · Stefanos Zafeiriou<sup>1</sup> · Jiankang Deng<sup>1</sup>**
-
-<sup>1</sup> Imperial College London · <sup>2</sup> Princeton University
+<p align="center">Imperial College London · Princeton University</p>
 
 ## Overview
 
