@@ -5,8 +5,9 @@
   <a href="https://tomtomtommi.github.io/SGT/"><img src="https://img.shields.io/badge/SGT-Project%20Page-blue" alt="SGT project page"></a>
 </p>
 
-**Junpeng Jing · Yihan Wang · Zhelun Shen · Rolandos Alexandros Potamias · Stefanos Zafeiriou · Jiankang Deng**
+**Junpeng Jing<sup>1</sup> · Yihan Wang<sup>2</sup> · Zhelun Shen<sup>1</sup> · Rolandos Alexandros Potamias<sup>1</sup> · Stefanos Zafeiriou<sup>1</sup> · Jiankang Deng<sup>1</sup>**
 
+<sup>1</sup> Imperial College London · <sup>2</sup> Princeton University
 
 ## Overview
 
@@ -19,7 +20,7 @@ trained with Simplified Mixture-of-Laplace.
 ## Performance Snapshot
 
 <p align="center">
-  <img src="./assets/sgt_radar.png" alt="SGT zero-shot and leaderboard performance compared with the best prior result for each metric" width="544">
+  <img src="./assets/sgt_radar.png" alt="SGT zero-shot and leaderboard performance compared with the best prior result for each metric" width="476">
 </p>
 
 
@@ -50,12 +51,6 @@ python demo.py
 
 The demo runs at 2208 × 1242 and saves raw disparity (`.npy`), a color
 visualization, a combined preview, and a raw point cloud (`.ply`) in `outputs/`.
-It uses the same color scale and camera calibration as the project page.
-Disparity is measured in pixels and point coordinates are in metres.
-The project outputs were reproduced exactly on an NVIDIA H200 with
-PyTorch 2.12.1 and xFormers 0.0.35. On the same GPU, the demo without
-xFormers peaked at 31.3 GiB of allocated GPU memory and showed small numerical
-differences.
 
 ## Evaluation
 
