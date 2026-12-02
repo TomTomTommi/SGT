@@ -9,11 +9,8 @@
 
 ## Overview
 
-SGT maintains matching features, recurrent states, and disparity predictions at
-full image resolution. A shared Depth Anything V2 Large encoder extracts stereo
-features, a ViT-S initializes disparity, and a shared ViT-L updater performs
-four refinement iterations using warped right-view features. The model is
-trained with Simplified Mixture-of-Laplace.
+SGT uses standard vision transformers to initialize and refine disparity from rectified stereo pairs. Horizontal feature warping provides geometric guidance during refinement. Dense matching features, recurrent states, and disparity predictions stay at the input resolution throughout.
+On the ETH3D test leaderboard, SGT reduces zero-shot Bad-1 error on non-occluded pixels from 0.26% to 0.15%, a relative reduction of 42.3% against MatchAttention.
 
 ![SGT stereo inputs and animated raw point clouds for three scenes](./assets/sgt-teaser.gif)
 
