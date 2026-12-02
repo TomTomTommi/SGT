@@ -10,7 +10,7 @@
 ## Overview
 
 SGT uses standard vision transformers to initialize and refine disparity from rectified stereo pairs. Horizontal feature warping provides geometric guidance during refinement. Dense matching features, recurrent states, and disparity predictions stay at the input resolution throughout.
-On the ETH3D test leaderboard, SGT reduces zero-shot Bad-1 error on non-occluded pixels from 0.26% to 0.15%, a relative reduction of 42.3% against MatchAttention.
+On the ETH3D test leaderboard, SGT reduces zero-shot Bad-1 error on non-occluded pixels from 0.26% to 0.15%, a relative reduction of 42.3% against prior SOTA.
 
 ![SGT stereo inputs and animated raw point clouds for three scenes](./assets/sgt-teaser.gif)
 
