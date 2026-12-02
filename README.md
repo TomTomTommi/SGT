@@ -19,7 +19,7 @@ trained with Simplified Mixture-of-Laplace.
 ## Performance Snapshot
 
 <p align="center">
-  <img src="./assets/sgt_radar.png" alt="SGT zero-shot and leaderboard performance compared with the best prior result for each metric" width="680">
+  <img src="./assets/sgt_radar.png" alt="SGT zero-shot and leaderboard performance compared with the best prior result for each metric" width="544">
 </p>
 
 

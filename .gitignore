@@ -6,12 +6,9 @@ __pycache__/
 build/
 dist/
 /checkpoints/
-/datasets/*
-!/datasets/.gitkeep
-/outputs/*
-!/outputs/.gitkeep
-/results/*
-!/results/.gitkeep
+/datasets
+/outputs/
+/results/
 .DS_Store
 # Local manuscript used to prepare the code release.
 /CVPR_2027_SGT.pdf
