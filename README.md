@@ -7,6 +7,12 @@
 
 <p align="center">Imperial College London · Princeton University</p>
 
+## Raw point-cloud teaser
+
+![SGT stereo inputs and animated raw point clouds for three scenes](./assets/sgt-teaser.gif)
+
+[Download MP4](./assets/sgt-teaser.mp4?raw=true)
+
 ## Overview
 
 SGT maintains matching features, recurrent states, and disparity predictions at
