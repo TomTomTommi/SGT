@@ -1,0 +1,26 @@
+SGT inference release
+
+The stereo network and supporting layers were extracted and simplified from
+the authors' StereoGeometry implementation, originally based on WAFT.
+The original BSD 3-Clause copyright and license are retained in LICENSE.
+Public model, module, and command-line names use SGT. Historical attribution
+is retained here rather than removed during renaming.
+
+The DINOv2 implementation in sgt/backbone was obtained through Depth Anything V2:
+https://github.com/DepthAnything/Depth-Anything-V2
+https://github.com/facebookresearch/dinov2
+Copyright (c) Meta Platforms, Inc. and affiliates.
+The upstream source headers are retained. Its Apache License, Version 2.0,
+is included at sgt/backbone/LICENSE. Files modified for SGT carry change notices.
+
+timm is an external dependency:
+https://github.com/huggingface/pytorch-image-models
+
+assets/kitchen_sink_left.png and assets/kitchen_sink_right.png are the original
+rectified kitchen-sink stereo pair (indoor2_video039_000166) from the authors'
+SGT real-world examples:
+https://tomtomtommi.github.io/SGT/
+
+This source-code release does not relicense pretrained model weights.
+The Depth Anything V2 project identifies its Large pretrained weights as
+CC-BY-NC-4.0; see https://github.com/DepthAnything/Depth-Anything-V2#license.
